@@ -1,0 +1,1 @@
+[![Project7 IaC Check](https://github.com/vinodh05/Capstone-project7/actions/workflows/project7-iac-check.yml/badge.svg)](https://github.com/vinodh05/Capstone-project7/actions/workflows/project7-iac-check.yml)
